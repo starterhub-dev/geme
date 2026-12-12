@@ -1,0 +1,1 @@
+{"name":"ember-wild-radio-prototype","private":true,"version":"0.1.0","type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0","test":"node --test"},"dependencies":{"@babylonjs/core":"9.39.0"},"devDependencies":{"vite":"^7.0.0"}}
